@@ -1,0 +1,60 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+    <style>
+        table, td { 
+            width: 300px;
+            height: 400px;
+            border: 2px solid black;
+            border-collapse: collapse; 
+            margin-left: auto;
+            margin-right: auto;
+           
+           }
+
+        td {
+            border: 2px solid transparent;
+        }
+
+        .a{
+            border: 2px solid red;
+            margin: 20px;
+            padding: 30px;           
+            
+        }
+
+        .b {
+            border: 2px solid orange;
+            margin: 15px;
+            padding: 30px;
+        }
+
+        .c {
+            border: 2px solid black;
+            margin: 10px;
+            padding: 50px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td class="c">
+                <table>
+                    <tr>
+                        <td class="b">
+                            <table>
+                                <tr>
+                                    <td class="a"></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
